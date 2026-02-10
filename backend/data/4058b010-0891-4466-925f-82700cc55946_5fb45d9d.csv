@@ -1,0 +1,81 @@
+supplier_id,supplier_name,contact_name,contact_email,state,payment_terms,cogs_ytd,on_time_delivery_pct,contract_start_date,contract_end_date,risk_rating,ap_balance_outstanding
+SUP-001,FastShip Logistics,Mike Doe,mike.doe@fastship.com,NJ,Net 90,4489027.56,89.8,2021-07-04,2026-02-11,Low,118020.58
+SUP-002,Precision Metals Co,Tom Kim,tom.kim@precision.com,NJ,Net 30,2633689.92,94.5,2023-12-12,2025-09-15,Medium,442282.43
+SUP-003,EcoPackaging Ltd,Jane Kim,jane.kim@ecopackaging.com,NY,Net 60,1679965.26,87.2,2023-03-10,2025-08-30,Medium,109004.19
+SUP-004,Summit Electronics,John Roe,john.roe@summit.com,FL,Net 60,,77.5,2021-04-25,2026-05-18,High,187352.49
+SUP-005,Apex Chemical Supply,John Moe,john.moe@apex.com,GA,Net 90,2400527.91,77.3,2022-07-23,2025-05-29,Medium,237610.89
+SUP-006,CoreTech Components,Mike Moe,mike.moe@coretech.com,CA,COD,222306.69,91.8,04/22/2021,2026-12-09,Low,126491.45
+SUP-007,Atlas Raw Materials,Sara Moe,sara.moe@atlas.com,PA,NET 60,4520627.64,90.2,2024-01-01,2025-08-31,Medium,194235.51
+SUP-008,ProSource Industrial,Sara Moe,sara.moe@prosource.com,IL,Net 30,4684795.9,92.3,2022-09-02,2023-06-30,Low,457945.4
+SUP-009,Vertex Solutions,Lisa Moe,,NJ,Net 90,3957121.13,78.1,2021-06-14,2026-05-19,Medium,368470.98
+SUP-010,Northstar Fabrication,Mike Lee,mike.lee@northstar.com,NJ,Net 30,4130784.29,90.6,2023-11-03,2025-03-09,Medium,210435.27
+SUP-011,Pacific Trading Co,Lisa Kim,lisa.kim@pacific.com,NC,Net 60,2293645.68,70.8,2021-04-17,10/19/2026,Low,315078.17
+SUP-012,Continental Supply,Lisa Roe,lisa.roe@continental.com,QQ,Net 90,1040372.82,79.0,2021-06-18,2025-04-24,Low,124801.78
+SUP-013,Titan Warehousing,Lisa Roe,lisa.roe@titan.com,VA,COD,3444479.22,93.4,2022-10-17,2026-04-08,Medium,436752.92
+SUP-014,Oakwood Materials,Jane Moe,jane.moe@oakwood.com,TX,COD,4142504.62,,2022-02-11,2025-03-28,Medium,183799.78
+SUP-015,ClearView Optics,Sara Lee,sara.lee@clearview.com,VA,COD,1161211.31,98.0,2022-04-14,2025-04-02,medium,99133.1
+SUP-016,RapidFill Services,Lisa Roe,lisa.roe@rapidfill.com,CA,Net 90,3109120.05,87.7,2021-11-02,2025-04-02,Medium,85061.44
+SUP-017,Evergreen Supplies,Tom Doe,tom.doe@evergreen.com,CA,COD,2204035.74,97.1,2023-07-19,2026-11-21,Medium,59256.17
+SUP-018,Coastal Commodities,Lisa Roe,lisa.roe@coastal.com,FL,Net 60,,84.6,2021-09-24,2026-03-18,Low,300041.39
+SUP-019,Metro Industrial,Mike Roe,mike.roe@metro.com,MA,Net 45,2072194.3,74.3,2022-08-18,2025-09-26,Low,308840.12
+SUP-020,Global Parts Inc,Jane Moe,not-an-email,OH,Net 90,474406.44,83.8,2022-10-25,2026-12-11,Medium,343426.22
+SUP-021,FastShip Logistics #21,Lisa Lee,lisa.lee@fastship.com,NC,Net 90,3693715.32,77.6,2021-07-15,2026-07-25,Low,26056.31
+SUP-022,Precision Metals Co #22,Jane Lee,jane.lee@precision.com,NJ,Net 60,4983860.21,97.7,04/04/2021,2025-01-06,Medium,252271.0
+SUP-023,EcoPackaging Ltd #23,Sara Moe,sara.moe@ecopackaging.com,MA,Net 60,704579.36,96.3,2021-03-26,2026-08-18,Low,130145.83
+SUP-024,Summit Electronics #24,Tom Lee,tom.lee@summit.com,NJ,Net 60,4395588.92,73.9,2022-10-12,2026-12-29,High,216464.83
+SUP-025,Apex Chemical Supply #25,Mike Doe,mike.doe@apex.com,WA,Net 30,890000000.0,84.7,2022-07-30,2026-01-05,Medium,141462.75
+SUP-026,CoreTech Components #26,Mike Kim,mike.kim@coretech.com,VA,Net 60,2609014.79,82.9,2021-12-04,2025-11-20,Medium,381837.71
+SUP-027,Atlas Raw Materials #27,Jane Kim,jane.kim@atlas.com,VA,Net 90,313449.83,74.4,2022-04-16,2025-07-07,Low,235123.77
+SUP-028,ProSource Industrial #28,Jane Lee,jane.lee@prosource.com,MA,NET 30,4976248.63,97.4,2021-03-25,2026-03-29,Medium,494409.29
+SUP-029,Vertex Solutions #29,Tom Lee,tom.lee@vertex.com,CO,Net 90,606829.87,91.2,2021-10-31,2025-05-07,Medium,46788.94
+SUP-030,Northstar Fabrication #30,Mike Roe,,VA,Net 45,3762186.42,94.3,2022-03-11,2026-08-21,Low,263007.7
+SUP-031,Pacific Trading Co #31,Tom Roe,tom.roe@pacific.com,MA,Net 30,1268479.31,84.7,2021-07-13,2025-12-03,Low,142140.63
+SUP-032,Continental Supply #32,Lisa Doe,lisa.doe@continental.com,MA,Net 60,2972175.56,98.1,2022-10-25,2025-06-07,Low,40531.62
+SUP-033,Titan Warehousing #33,Lisa Lee,lisa.lee@titan.com,CO,Net 60,,70.2,2021-03-31,2026-11-03,High,475447.98
+SUP-034,Oakwood Materials #34,Mike Kim,mike.kim@oakwood.com,TX,Net 45,4323230.28,93.6,2022-08-03,2025-11-27,Low,371900.0
+SUP-035,ClearView Optics #35,Tom Kim,tom.kim@clearview.com,MA,Net 30,2024349.56,75.3,2023-03-28,2023-06-30,Low,426172.92
+SUP-036,RapidFill Services #36,Jane Lee,jane.lee@rapidfill.com,AZ,Net 90,1460432.65,92.2,2021-11-12,2025-05-04,Medium,245422.55
+SUP-037,Evergreen Supplies #37,Sara Moe,sara.moe@evergreen.com,NJ,COD,699869.01,89.6,2023-01-23,2026-06-09,Low,244811.52
+SUP-038,Coastal Commodities #38,Sara Lee,sara.lee@coastal.com,IL,COD,3021686.71,72.7,2023-05-16,01/13/2026,High,93177.92
+SUP-039,Metro Industrial #39,Lisa Lee,lisa.lee@metro.com,NY,Net 30,2591040.22,98.7,2022-04-05,2026-10-26,Low,465333.81
+SUP-040,Global Parts Inc #40,Tom Kim,tom.kim@global.com,NY,Net 60,2367684.9,72.3,2023-09-06,2025-11-04,Low,492093.12
+SUP-040,Global Parts Inc #40,Tom Kim,tom.kim@global.com,NY,Net 60,2367684.9,72.3,2023-09-06,2025-11-04,Low,492093.12
+SUP-042,Precision Metals Co #42,Tom Doe,tom.doe@precision.com,GA,Net 90,2094446.05,83.7,2022-06-03,2025-12-30,Medium,292783.94
+SUP-043,EcoPackaging Ltd #43,Tom Doe,tom.doe@ecopackaging.com,NY,Net 90,938783.37,75.4,2023-03-16,2025-02-16,Low,208125.78
+SUP-044,Summit Electronics #44,Lisa Moe,lisa.moe@summit.com,WA,COD,3634268.69,,2023-07-11,2026-10-01,Medium,170667.19
+SUP-045,Apex Chemical Supply #45,Jane Roe,jane.roe@apex.com,TX,Net 30,3747795.13,87.8,2021-08-06,2026-03-21,high,8957.61
+SUP-046,CoreTech Components #46,Sara Doe,sara.doe@coretech.com,CA,Net 45,3296214.81,83.6,2023-04-10,2026-11-05,High,362955.7
+SUP-047,Atlas Raw Materials #47,Mike Kim,mike.kim@atlas.com,VA,COD,1835607.48,89.9,2023-03-20,2025-11-06,Low,62544.74
+SUP-048,ProSource Industrial #48,John Roe,john.roe@prosource.com,NY,Net 30,3495360.59,75.6,02/24/2021,2025-08-03,Medium,324311.61
+SUP-049,Vertex Solutions #49,Lisa Roe,lisa.roe@vertex.com,MA,COD,995026.54,78.9,2023-08-08,2025-06-01,Medium,210939.61
+SUP-050,Northstar Fabrication #50,John Roe,missing@,NJ,Net 45,3706966.85,83.1,2023-09-21,2026-04-28,Low,429898.22
+SUP-051,Pacific Trading Co #51,Tom Roe,tom.roe@pacific.com,FL,Net 60,2868680.79,94.6,2021-04-15,2025-12-08,Low,51331.76
+SUP-052,Continental Supply #52,Lisa Lee,lisa.lee@continental.com,MA,Net 90,,87.6,2022-08-19,2025-02-07,Medium,199840.19
+SUP-053,Titan Warehousing #53,Tom Kim,tom.kim@titan.com,NC,COD,4679640.72,96.7,2023-09-27,2025-08-26,Low,264154.4
+SUP-054,Oakwood Materials #54,Sara Kim,sara.kim@oakwood.com,WA,COD,364377.32,96.3,2023-05-05,2026-04-30,Low,247394.4
+SUP-055,ClearView Optics #55,Lisa Moe,,CO,Net 90,152994.28,78.5,2022-01-29,2026-04-26,Medium,219055.34
+SUP-056,RapidFill Services #56,Tom Roe,tom.roe@rapidfill.com,QQ,Net 60,4612591.2,95.2,2023-08-18,2025-05-15,Medium,361497.5
+SUP-057,Evergreen Supplies #57,Sara Lee,sara.lee@evergreen.com,VA,Net 60,3990064.69,93.6,2021-11-28,2026-09-29,Low,141228.61
+SUP-058,Coastal Commodities #58,Lisa Doe,lisa.doe@coastal.com,PA,Net 90,689027.94,75.9,2023-10-05,2023-06-30,Medium,471527.35
+SUP-059,Metro Industrial #59,Sara Moe,sara.moe@metro.com,FL,Net 45,2806311.03,99.5,2023-01-05,2025-09-25,Medium,338463.93
+SUP-060,Global Parts Inc #60,Jane Kim,jane.kim@global.com,CA,Net 30,1721787.04,145.0,2022-04-10,2025-05-04,High,112047.82
+SUP-061,FastShip Logistics #61,Mike Moe,mike.moe@fastship.com,AZ,Net 60,3858400.81,92.7,2022-07-02,2025-06-04,High,302144.74
+SUP-062,Precision Metals Co #62,John Doe,john.doe@precision.com,NJ,NET 90,4004985.08,98.4,2021-08-16,2025-04-19,High,304827.92
+SUP-063,EcoPackaging Ltd #63,John Kim,john.kim@ecopackaging.com,CA,COD,571784.86,88.6,2022-02-25,2026-01-06,Low,364174.64
+SUP-064,Summit Electronics #64,Lisa Lee,lisa.lee@summit.com,AZ,COD,2517035.45,95.7,2021-11-12,2026-10-25,Medium,167303.76
+SUP-065,Apex Chemical Supply #65,Jane Doe,jane.doe@apex.com,VA,Net 45,2223586.88,82.3,2021-01-14,09/09/2025,Medium,170660.03
+SUP-066,CoreTech Components #66,Tom Roe,tom.roe@coretech.com,NY,Net 60,1893559.97,92.3,2023-01-09,2026-10-07,Low,75805.61
+SUP-067,Atlas Raw Materials #67,Tom Lee,tom.lee@atlas.com,AZ,Net 45,733071.95,82.7,2023-04-19,2026-04-15,High,397303.67
+SUP-068,ProSource Industrial #68,Mike Doe,mike.doe@prosource.com,CO,Net 45,,91.2,2023-11-26,2025-03-13,Low,169151.81
+SUP-069,Vertex Solutions #69,Sara Roe,sara.roe@vertex.com,MA,Net 30,1996668.02,71.1,2021-11-06,2026-08-12,Low,488866.49
+SUP-070,Northstar Fabrication #70,Lisa Kim,lisa.kim@northstar.com,IL,Net 90,2039913.95,90.1,09/16/2022,2025-11-18,Medium,3951.12
+SUP-071,Pacific Trading Co #71,Mike Kim,mike.kim@pacific.com,OH,Net 45,3516460.57,83.2,2022-02-25,2026-07-12,High,394170.79
+SUP-072,Continental Supply #72,Lisa Lee,lisa.lee@continental.com,NC,Net 60,4443990.74,,2023-04-09,2025-07-22,Medium,42140.46
+SUP-073,Titan Warehousing #73,Tom Moe,tom.moe@titan.com,MA,Net 45,2626325.03,86.0,2022-03-14,2025-04-06,High,275892.93
+SUP-074,Oakwood Materials #74,Tom Moe,tom.moe@oakwood.com,AZ,Net 45,165937.62,96.3,2022-06-14,2025-09-05,Medium,363254.62
+SUP-075,ClearView Optics #75,Tom Doe,tom.doe@clearview.com,NC,Net 30,4215838.03,77.7,2023-11-06,2025-12-29,Low,-250000.0
+SUP-076,RapidFill Services #76,Lisa Doe,lisa.doe@rapidfill.com,CO,Net 60,2883554.64,70.2,2022-11-26,2025-08-30,High,282798.61
+SUP-077,Evergreen Supplies #77,Lisa Kim,lisa.kim@evergreen.com,VA,COD,1207497.59,78.8,2021-10-14,2026-01-22,High,368756.16
+SUP-078,Coastal Commodities #78,John Moe,john.moe@coastal.com,GA,COD,1003148.55,93.0,2023-07-20,2025-04-11,Low,355820.21
+SUP-079,Metro Industrial #79,Sara Doe,sara.doe@metro.com,NY,Net 30,2153189.33,73.8,2022-03-16,2026-04-02,Low,184647.11
+SUP-080,Global Parts Inc #80,Tom Lee,tom.lee@global.com,OH,COD,2618777.75,81.6,2022-06-25,2026-08-22,Medium,318230.57

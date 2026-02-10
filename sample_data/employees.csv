@@ -1,0 +1,121 @@
+employee_id,first_name,last_name,department,title,hire_date,salary_annual,comp_bonus,headcount_status,turnover_risk_score,manager_employee_id
+EMP-0001,Barbara,Martin,HR,Senior Manager,2021-01-30,145615.1,43002.82,On Leave,0.28,
+EMP-0002,Linda,Jackson,Marketing,Analyst,2023-11-24,208850.33,29969.19,On Leave,0.03,
+EMP-0003,Barbara,Gonzalez,Marketing,Senior Manager,2019-05-09,,25967.32,Active,0.01,
+EMP-0004,Michael,Gonzalez,Sales,Manager,2022-01-21,170619.51,13293.01,On Leave,0.26,
+EMP-0005,David,Thomas,HR,Manager,2020-01-24,147247.85,9300.14,Active,0.37,
+EMP-0006,Richard,Rodriguez,Product,Associate,2019-06-22,245750.85,50576.4,Active,0.72,
+EMP-0007,Linda,Moore,Legal,SVP,04/10/2022,85192.96,20447.27,Active,0.47,
+EMP-0008,James,Garcia,Legal,Senior Manager,2019-07-05,249090.16,63472.4,ON LEAVE,0.53,
+EMP-0009,William,Thomas,Operations,Manager,2018-07-15,126672.39,26241.83,Active,0.22,
+EMP-0010,David,Thomas,,Senior Manager,2021-10-02,98252.67,10620.33,On Leave,0.93,
+EMP-0011,David,Lopez,Engineering,Senior Manager,2019-05-12,116973.55,23848.07,On Leave,0.2,
+EMP-0012,Christopher,Moore,Marketing,SVP,2015-01-15,117797.35,23790.1,Terminated,0.77,
+EMP-0013,Joseph,Williams,Legal,Director,2021-03-19,140069.18,40196.82,Active,0.64,
+EMP-0014,William,Wilson,Legal,SVP,2018-10-20,61217.95,6310.81,Active,0.32,
+EMP-0015,Elizabeth,Rodriguez,Legal,Manager,,205099.68,57762.42,On Leave,0.52,
+EMP-0016,Joseph,Wilson,Marketing,Associate,2018-04-05,70633.18,4971.74,Active,0.94,
+EMP-0017,Robert,Miller,Marketing,Senior Manager,2019-02-26,64588.51,18151.83,Terminated,0.55,
+EMP-0018,James,Gonzalez,sales,Analyst,2020-12-11,171710.95,4343.15,Terminated,0.31,
+EMP-0019,Linda,Martinez,Product,VP,2019-06-02,71911.81,18089.8,Active,0.04,
+EMP-0020,Barbara,Hernandez,Product,Senior Manager,2021-01-20,157451.78,6382.22,On Leave,0.18,
+EMP-0021,Karen,Anderson,Legal,Director,2023-12-27,108480.57,11298.3,On Leave,0.23,EMP-0003
+EMP-0022,Joseph,Martinez,HR,Senior Manager,2020-11-30,,243.59,On Leave,0.82,EMP-0005
+EMP-0023,Barbara,Martinez,Product,Director,2018-02-04,185992.84,27448.73,Terminated,0.3,EMP-0014
+EMP-0024,Elizabeth,Martin,Finance,SVP,2018-01-30,157383.5,8903.39,On Leave,0.44,EMP-0008
+EMP-0025,Jennifer,Gonzalez,Legal,Associate,2020-12-13,61238.0,11488.06,On Leave,0.76,EMP-0020
+EMP-0026,David,Martinez,Operations,Senior Manager,2020-02-10,219963.81,12036.89,Active,0.11,EMP-0015
+EMP-0027,Karen,Anderson,Operations,VP,2023-07-09,83496.84,485.84,Active,0.97,EMP-0001
+EMP-0028,Jennifer,Brown,Operations,Manager,2019-05-28,191615.17,41797.42,Active,0.09,EMP-0001
+EMP-0029,Jessica,Miller,HR,Senior Manager,2021-06-30,206073.69,30811.88,Active,0.46,EMP-0002
+EMP-0030,William,Williams,Marketing,Analyst,12/27/2020,204008.85,4368.93,Terminated,0.18,EMP-0009
+EMP-0030,William,Williams,Marketing,Analyst,12/27/2020,204008.85,4368.93,Terminated,0.18,EMP-0009
+EMP-0032,Michael,Anderson,Sales,Director,2020-05-03,141929.24,29014.98,Active,0.94,EMP-0006
+EMP-0033,Mary,Moore,Sales,Manager,2023-05-26,175896.6,10486.44,Active,0.86,EMP-0007
+EMP-0034,Patricia,Davis,Legal,Manager,2018-03-03,79308.87,6569.15,Active,0.4,EMP-0008
+EMP-0035,James,Johnson,Product,VP,2019-09-27,121136.73,3251.79,Active,0.5,EMP-0673
+EMP-0036,Mary,Johnson,HR,VP,2019-09-23,188772.27,44822.06,Active,0.49,EMP-0011
+EMP-0037,Sarah,Lopez,,VP,2020-03-01,49377.33,5595.97,Active,0.25,EMP-0002
+EMP-0038,Jessica,Anderson,Operations,Director,2023-07-01,83904.05,4697.62,Active,0.32,EMP-0015
+EMP-0039,David,Martin,Marketing,Analyst,2023-12-16,76780.22,6810.54,Active,0.54,EMP-0015
+EMP-0040,James,Taylor,Legal,VP,2020-01-30,226001.14,42018.22,ACTIVE,0.78,EMP-0008
+EMP-0041,William,Williams,Legal,Associate,2023-11-17,185060.96,42512.25,Active,0.61,EMP-0011
+EMP-0042,Susan,Hernandez,Sales,Analyst,2015-01-15,180072.66,2364.93,Active,0.18,EMP-0002
+EMP-0043,Michael,Brown,Product,Associate,2019-02-09,51522.52,9919.4,Terminated,0.66,EMP-0017
+EMP-0044,Karen,Jackson,Operations,Analyst,2022-02-09,90248.17,19435.26,Active,0.93,EMP-0007
+EMP-0045,Jessica,Williams,Product,SVP,2018-09-06,,26539.88,Terminated,0.82,EMP-0002
+EMP-0046,Karen,Rodriguez,Engineering,VP,2018-10-16,216063.58,5051.7,Active,0.96,EMP-0004
+EMP-0047,Patricia,Davis,Legal,Associate,2020-03-02,152869.36,11408.47,Active,0.56,EMP-0018
+EMP-0048,Susan,Brown,HR,VP,2023-02-22,189022.84,24218.08,Active,0.17,EMP-0006
+EMP-0049,Sarah,Gonzalez,HR,VP,2019-10-10,154449.6,27797.02,Active,0.9,EMP-0018
+EMP-0050,William,Lopez,Legal,SVP,2022-10-30,12500000.0,20800.65,Active,0.56,EMP-0007
+EMP-0051,Richard,Moore,Operations,Manager,2023-01-28,136737.46,16289.15,Active,0.98,EMP-0020
+EMP-0052,James,Taylor,Marketing,Manager,2018-01-27,106568.46,7093.84,Active,0.02,EMP-0009
+EMP-0053,Sarah,Taylor,Marketing,Analyst,2018-06-04,139375.81,6527.27,Active,0.37,EMP-0019
+EMP-0054,Linda,Davis,Operations,SVP,2021-05-15,63840.55,7657.0,Active,0.73,EMP-0011
+EMP-0055,Jessica,Garcia,Product,SVP,,167022.4,15051.72,On Leave,0.38,EMP-0002
+EMP-0056,William,Lopez,Legal,Senior Manager,05/09/2019,223306.24,15188.24,On Leave,0.93,EMP-0013
+EMP-0057,Mary,Martinez,Engineering,Manager,2019-09-05,112000.48,23445.13,Active,0.05,EMP-0013
+EMP-0058,Joseph,Martin,Sales,Associate,2022-11-05,104405.52,12350.83,Active,0.34,EMP-0016
+EMP-0059,Christopher,Johnson,Legal,Manager,2018-12-15,126698.04,16514.75,Active,0.76,EMP-0016
+EMP-0060,Sarah,Miller,product,Senior Manager,2020-03-14,160039.36,47871.55,On Leave,0.25,EMP-0003
+EMP-0061,David,Wilson,HR,VP,2019-01-02,68068.62,8445.59,Active,0.35,EMP-0011
+EMP-0062,Barbara,Martin,Engineering,SVP,2021-06-02,79697.33,8361.44,Terminated,0.62,EMP-0015
+EMP-0063,Mary,Davis,Finance,VP,2022-03-12,76978.2,16823.28,Active,HIGH,EMP-0002
+EMP-0064,Linda,Martin,Marketing,SVP,2021-03-24,47815.33,9952.21,Active,0.31,EMP-0016
+EMP-0065,James,Hernandez,Finance,VP,2020-05-17,86779.28,13622.59,Active,0.55,EMP-0020
+EMP-0066,John,Smith,Legal,Director,2023-11-28,53913.81,2754.77,Active,0.2,EMP-0020
+EMP-0067,David,Johnson,Product,VP,2018-02-04,58652.55,11619.77,Active,0.86,EMP-0001
+EMP-0068,Elizabeth,Gonzalez,Finance,Senior Manager,2023-09-14,,7327.01,Active,0.48,EMP-0020
+EMP-0069,Sarah,Williams,Marketing,Associate,2023-08-13,243192.23,40906.46,Active,0.04,EMP-0017
+EMP-0070,Elizabeth,Hernandez,Product,Senior Manager,2019-10-06,48766.31,10011.4,Active,0.63,EMP-0756
+EMP-0071,David,Johnson,Operations,Senior Manager,2018-05-01,238548.02,67922.95,Active,0.15,EMP-0013
+EMP-0072,John,Williams,Legal,Director,2020-07-20,130553.33,22438.14,Terminated,0.97,EMP-0020
+EMP-0073,William,Anderson,Marketing,Associate,2019-07-22,164111.29,33678.03,Active,0.86,EMP-0010
+EMP-0074,Thomas,Jones,,SVP,2019-08-18,179527.51,30421.53,Active,0.32,EMP-0018
+EMP-0075,Sarah,Brown,Marketing,Manager,2019-08-20,194051.3,44560.1,Terminated,0.96,EMP-0010
+EMP-0076,Joseph,Rodriguez,Marketing,SVP,2020-02-09,66888.14,3707.2,On Leave,0.62,EMP-0020
+EMP-0077,Christopher,Martin,Finance,Director,2020-08-09,92337.04,722.57,Active,0.69,EMP-0016
+EMP-0078,John,Taylor,Product,VP,2022-03-12,82715.18,-15000.0,Terminated,0.14,EMP-0007
+EMP-0079,Linda,Johnson,Legal,SVP,2018-03-03,234714.19,66907.49,Active,0.74,EMP-0007
+EMP-0080,Michael,Williams,Marketing,Senior Manager,06/30/2023,186011.85,48369.12,Active,0.43,EMP-0002
+EMP-0081,Karen,Gonzalez,HR,Senior Manager,2023-11-22,176485.73,37279.75,Active,0.52,EMP-0015
+EMP-0082,Joseph,Johnson,Finance,Director,2022-06-09,246685.28,2904.84,Terminated,0.52,EMP-0002
+EMP-0083,Michael,Martinez,Product,Senior Manager,2021-06-01,203603.79,17463.99,Active,0.42,EMP-0020
+EMP-0084,Mary,Taylor,Marketing,Senior Manager,2023-01-25,63540.37,9543.59,Active,0.78,EMP-0018
+EMP-0085,John,Gonzalez,Legal,Manager,2023-01-21,50106.98,6819.77,ACTIVE,0.88,EMP-0003
+EMP-0086,David,Hernandez,Marketing,VP,2019-05-22,63694.2,13494.76,Active,0.09,EMP-0013
+EMP-0087,Thomas,Martin,Marketing,Senior Manager,2022-04-08,54000.75,2768.38,Active,0.57,EMP-0005
+EMP-0088,Jennifer,Jones,Marketing,SVP,,131014.25,12165.39,Terminated,0.29,EMP-0006
+EMP-0089,Patricia,Jones,Finance,Analyst,2020-11-02,,7091.58,Terminated,0.54,EMP-0001
+EMP-0090,Karen,Thomas,Finance,Associate,2023-05-03,138016.39,18295.81,On Leave,0.6,EMP-0008
+EMP-0090,Karen,Thomas,Finance,Associate,2023-05-03,138016.39,18295.81,On Leave,0.6,EMP-0008
+EMP-0092,Christopher,Martin,Operations,Manager,2018-12-26,55051.43,6886.22,Active,0.16,EMP-0010
+EMP-0093,Karen,Martin,Marketing,Senior Manager,2022-01-15,235953.36,6592.04,Active,0.32,EMP-0013
+EMP-0094,Robert,Wilson,Sales,Manager,2023-04-13,72581.89,15125.04,Active,0.33,EMP-0014
+EMP-0095,Thomas,Miller,Finance,Director,2015-01-15,67406.96,14756.63,On Leave,0.99,EMP-0016
+EMP-0096,Karen,Martinez,Legal,Director,2021-07-20,98230.31,16948.93,On Leave,0.35,EMP-0005
+EMP-0097,Karen,Jackson,Product,Director,2023-08-01,145963.41,7877.96,On Leave,0.23,EMP-0010
+EMP-0098,Michael,Smith,Sales,Analyst,2023-03-20,173219.45,6128.11,Active,0.8,EMP-0014
+EMP-0099,Susan,Johnson,HR,Manager,2020-05-19,47315.94,2855.81,Active,0.25,EMP-0003
+EMP-0100,Elizabeth,Martinez,,SVP,2018-01-26,68336.54,6832.62,Terminated,0.72,EMP-0020
+EMP-0101,James,Garcia,Finance,Manager,2021-10-16,234067.35,33643.08,Terminated,0.8,EMP-0005
+EMP-0102,Jessica,Jones,Product,SVP,2021-10-04,139806.37,34147.7,Active,0.84,EMP-0010
+EMP-0103,Christopher,Hernandez,Engineering,Associate,2021-09-20,208904.74,55654.07,Active,0.07,EMP-0005
+EMP-0104,David,Smith,HR,Senior Manager,2023-12-29,217693.18,37289.64,Terminated,0.19,EMP-0004
+EMP-0105,Elizabeth,Hernandez,Engineering,Manager,2022-08-23,,16521.9,Active,0.45,EMP-0010
+EMP-0106,Michael,Taylor,Operations,Associate,2019-04-05,121714.22,1365.45,Active,0.91,EMP-0015
+EMP-0107,Thomas,Smith,Product,Director,2019-09-24,83993.39,23273.81,On Leave,0.31,EMP-0011
+EMP-0108,John,Brown,Marketing,Associate,2018-05-30,139170.52,29796.86,On Leave,0.12,EMP-0010
+EMP-0109,Mary,Martin,Sales,Manager,2023-03-28,227283.1,7030.06,Active,0.02,EMP-0010
+EMP-0110,Michael,Hernandez,Finance,Associate,03/19/2021,101713.16,9738.52,Terminated,0.67,EMP-0009
+EMP-0111,John,Garcia,Operations,Analyst,2018-03-04,241451.1,40536.68,Active,0.21,EMP-0012
+EMP-0112,Sarah,Hernandez,Operations,Associate,2021-03-06,162687.0,8359.26,Active,0.61,EMP-0011
+EMP-0113,Sarah,Anderson,Engineering,Associate,2018-04-29,141500.79,28674.96,Active,0.38,EMP-0003
+EMP-0114,Susan,Gonzalez,Marketing,VP,2023-01-01,171344.64,16060.51,Active,0.71,EMP-0018
+EMP-0115,Robert,Anderson,Marketing,Analyst,2023-04-03,64938.91,6046.95,Terminated,0.47,EMP-0573
+EMP-0116,Karen,Rodriguez,HR,Senior Manager,2020-01-22,188421.0,37600.2,Active,0.45,EMP-0001
+EMP-0117,Robert,Thomas,Sales,Manager,2023-05-15,139554.55,7150.84,Active,0.6,EMP-0005
+EMP-0118,Thomas,Brown,Legal,SVP,2019-03-15,111803.29,21783.24,Active,0.53,EMP-0013
+EMP-0119,Christopher,Wilson,Finance,Director,2020-09-25,157329.55,45966.58,Terminated,0.07,EMP-0007
+EMP-0120,Christopher,Wilson,Legal,Director,2021-11-02,156628.01,11096.51,Active,0.74,EMP-0019

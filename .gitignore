@@ -1,0 +1,9 @@
+env/
+node_modules/
+dist/
+.env
+__pycache__
+venv/
+*.sh
+.env.cicd
+uploads/
