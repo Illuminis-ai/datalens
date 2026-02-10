@@ -7,3 +7,4 @@ venv/
 *.sh
 .env.cicd
 uploads/
+sample_data/
